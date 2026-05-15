@@ -258,6 +258,16 @@ Program.cs
  System.Windows.Forms.Design.Editors.dll
  System.Windows.Forms.dll
  System.Windows.Forms.Primitives.dll
+<NUGET>/entityframework/6.4.4/lib/netstandard2.1/
+ EntityFramework.dll
+ EntityFramework.SqlServer.dll
+<NUGET>/
+ gmap.net.core/2.1.7/lib/net6.0/GMap.NET.Core.dll
+ gmap.net.winforms/2.1.7/lib/net6.0-windows7.0/GMap.NET.WindowsForms.dll
+ newtonsoft.json/13.0.1/lib/netstandard2.0/Newtonsoft.Json.dll
+ stub.system.data.sqlite.core.netstandard/1.0.118/lib/netstandard2.1/System.Data.SQLite.dll
+ system.data.sqlclient/4.9.0/lib/net8.0/System.Data.SqlClient.dll
+ system.data.sqlite.ef6/1.0.118/lib/netstandard2.1/System.Data.SQLite.EF6.dll
 
 [analyzerReferences]
 <DOTNET>/packs/Microsoft.NETCore.App.Ref/10.0.3/analyzers/dotnet/cs/

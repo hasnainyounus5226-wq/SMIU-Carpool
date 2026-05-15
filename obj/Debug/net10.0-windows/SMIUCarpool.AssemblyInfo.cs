@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SMIUCarpool")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80090dfa4cc6c95af9efc5b866f70b6c2119ce91")]
 [assembly: System.Reflection.AssemblyProductAttribute("SMIUCarpool")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SMIUCarpool")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
