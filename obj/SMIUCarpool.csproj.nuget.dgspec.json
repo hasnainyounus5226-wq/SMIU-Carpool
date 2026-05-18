@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\hasna\\OneDrive\\University\\Semester - 2\\OOPS\\Project\\SMIU-Carpool\\SMIUCarpool\\SMIUCarpool.csproj": {}
+    "C:\\Users\\HP\\SMIU-Carpool\\SMIUCarpool.csproj": {}
   },
   "projects": {
-    "C:\\Users\\hasna\\OneDrive\\University\\Semester - 2\\OOPS\\Project\\SMIU-Carpool\\SMIUCarpool\\SMIUCarpool.csproj": {
+    "C:\\Users\\HP\\SMIU-Carpool\\SMIUCarpool.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\hasna\\OneDrive\\University\\Semester - 2\\OOPS\\Project\\SMIU-Carpool\\SMIUCarpool\\SMIUCarpool.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\SMIU-Carpool\\SMIUCarpool.csproj",
         "projectName": "SMIUCarpool",
-        "projectPath": "C:\\Users\\hasna\\OneDrive\\University\\Semester - 2\\OOPS\\Project\\SMIU-Carpool\\SMIUCarpool\\SMIUCarpool.csproj",
-        "packagesPath": "C:\\Users\\hasna\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\hasna\\OneDrive\\University\\Semester - 2\\OOPS\\Project\\SMIU-Carpool\\SMIUCarpool\\obj\\",
+        "projectPath": "C:\\Users\\HP\\SMIU-Carpool\\SMIUCarpool.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\HP\\SMIU-Carpool\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\hasna\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0-windows"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0-windows7.0": {
@@ -62,7 +62,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
